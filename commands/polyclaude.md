@@ -1,6 +1,6 @@
 ---
 description: Analyze a question, plan, or idea from multiple cognitive perspectives simultaneously
-argument-hint: [--quick|--full] [--deep] [--include name,name] [--exclude name,name] <question>
+argument-hint: "[--quick|--full] [--deep] [--include name,name] [--exclude name,name] <question>"
 ---
 
 # PolyClaude Council
